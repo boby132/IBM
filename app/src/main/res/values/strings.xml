@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">VitalBMI</string>
+    <string name="app_subtitle">Clinical Body Mass &amp; Risk Model</string>
+    <string name="nav_calculator">Calculator</string>
+    <string name="nav_risk_model">Risk Model</string>
+    <string name="unit_metric">Metric (cm / kg)</string>
+    <string name="unit_imperial">Imperial (ft·in / lbs)</string>
+    <string name="standard_who_global">WHO Global</string>
+    <string name="standard_who_asia">Asia-Pacific</string>
+    <string name="section_measurements">Your Measurements</string>
+    <string name="label_height">Height</string>
+    <string name="label_weight">Weight</string>
+    <string name="label_feet">ft</string>
+    <string name="label_inches">in</string>
+    <string name="label_cm">cm</string>
+    <string name="label_kg">kg</string>
+    <string name="label_lbs">lbs</string>
+    <string name="label_bmi_result">Body Mass Index (BMI / IBM)</string>
+    <string name="label_healthy_range">Healthy Weight Band</string>
+    <string name="label_bmi_prime">BMI Prime</string>
+    <string name="label_next_outlook">What Happens Next</string>
+    <string name="label_system_risks">System Risk Profile</string>
+    <string name="label_recommended_steps">Recommended Next Steps</string>
+    <string name="label_all_cases_title">Clinical Risk Model Across All Cases</string>
+    <string name="label_all_cases_subtitle">Inspect how physiological risks and future trajectories shift across all six BMI classifications.</string>
+    <string name="label_your_current_case">Your Current Case</string>
+    <string name="label_if_unchanged">If Maintained</string>
+    <string name="label_if_rising">If Risk Escalates</string>
+    <string name="label_if_improving">Moving Toward Target</string>
+    <string name="label_reset_defaults">Reset</string>
+    <string name="disclaimer_clinical">Informational risk model based on WHO BMI classifications. BMI does not directly distinguish muscle mass from body fat; consult a clinician for personalized diagnosis.</string>
+    <string name="error_invalid_height">Enter a valid height (%1$s)</string>
+    <string name="error_invalid_weight">Enter a valid weight (%1$s)</string>
+</resources>

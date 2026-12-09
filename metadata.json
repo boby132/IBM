@@ -1,0 +1,6 @@
+{
+  "name": "VitalBMI",
+  "description": "Calculate Body Mass Index from height and weight with a comprehensive health risk model and next-step outlook for every BMI category.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
